@@ -1,4 +1,4 @@
-image: amazoncorretto:11
+image: eclipse-temurin:11
 
 before_script:
   - apt-get update -yqq
