@@ -26,7 +26,7 @@ release:
   only:
     - tags
   variables:
-    - VERSION: ${CI_COMMIT_REF_NAME#v}
+    VERSION: ${CI_COMMIT_REF_NAME#v}
   script:
     - sbt clean publishSigned
     - sbt sonatypeBundleRelease
