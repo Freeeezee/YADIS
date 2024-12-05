@@ -1,7 +1,3 @@
-stages:
-  - test
-  - release
-
 image: eclipse-temurin:11
 
 before_script:
@@ -16,18 +12,16 @@ before_script:
   - sbt sbtVersion
 
 test:
-  stage: test
   script:
     - sbt clean coverage test coverageReport
   coverage: '/Coverage was stmt=\[\d*.\d*%\]/'
 
 release:
-  stage: release
   only:
     - tags
   variables:
     VERSION: ${CI_COMMIT_REF_NAME#v}
-    PGP_KEYRING: "$CI_PROJECT_DIR/secring.gpg"
+    GPG_KEYRING: "$CI_PROJECT_DIR/secring.gpg"
   script:
     - echo "$GPG_KEY" | base64 -d > $GPG_KEYRING
     - gpg --import $PGP_KEYRING
