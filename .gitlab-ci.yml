@@ -10,6 +10,7 @@ before_script:
   - apt-get update -yqq
   - apt-get install sbt -yqq
   - sbt sbtVersion
+  - export VERSION=${CI_COMMIT_REF_NAME#v}
 
 test:
   script:
@@ -19,8 +20,6 @@ test:
 release:
   only:
     - tags
-  before_script:
-    - export VERSION=${CI_COMMIT_REF_NAME#v}
   script:
     - echo "Preparing release of version $VERSION"
     - echo "$KEY_PWD" | openssl enc -aes-256-cbc -salt -d -in key.asc.enc -out key.asc -iter 10000
