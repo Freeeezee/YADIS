@@ -21,9 +21,9 @@ release:
     - tags
   variables:
     VERSION: ${CI_COMMIT_REF_NAME#v}
-    GPG_KEYRING: "$CI_PROJECT_DIR/secring.gpg"
+  before_script:
+    - echo "KEY_PWD" | openssl enc -aes-256-cbc -salt -d -in key.asc.enc -out key.asc -iter 10000
+    - gpg --import key.asc
   script:
-    - echo "$GPG_KEY" | base64 -d > $GPG_KEYRING
-    - gpg --import $PGP_KEYRING
     - sbt clean publishSigned
     - sbt sonatypeBundleRelease
