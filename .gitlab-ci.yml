@@ -1,3 +1,7 @@
+stages:
+  - test
+  - release
+
 image: eclipse-temurin:11
 
 before_script:
@@ -12,6 +16,17 @@ before_script:
   - sbt sbtVersion
 
 test:
+  stage: test
   script:
     - sbt clean coverage test coverageReport
   coverage: '/Coverage was stmt=\[\d*.\d*%\]/'
+
+release:
+  stage: release
+  only:
+    - tags
+  variables:
+    - VERSION: ${CI_COMMIT_REF_NAME#v}
+  script:
+    - sbt clean publishSigned
+    - sbt sonatypeBundleRelease
