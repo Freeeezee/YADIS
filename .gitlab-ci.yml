@@ -19,7 +19,7 @@ test:
 release:
   only:
     - tags
-  before-script:
+  before_script:
     - export VERSION=${CI_COMMIT_REF_NAME#v}
   script:
     - echo "Preparing release of version $VERSION"
