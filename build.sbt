@@ -7,6 +7,7 @@ ThisBuild / scalaVersion := "3.5.0"
 lazy val root = (project in file("."))
   .settings(
     name := "yadis",
+    organization := "io.gitlab.freeeezee",
     idePackagePrefix := Some("io.gitlab.freeeezee.yadis"),
     description := "An automatic, easy to configure dependency injection framework for scala, inspired by .NET's DI framework.",
     homepage := Some(url("https://gitlab.com/Freeeezee/yadis")),
