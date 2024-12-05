@@ -1,4 +1,4 @@
-package org.yadis
+package io.gitlab.freeeezee.yadis
 
 import java.lang.reflect.Constructor
 import scala.reflect.ClassTag

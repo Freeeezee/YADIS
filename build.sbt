@@ -8,6 +8,7 @@ lazy val root = (project in file("."))
   .settings(
     name := "yadis",
     idePackagePrefix := Some("org.yadis")
+    idePackagePrefix := Some("io.gitlab.freeeezee.yadis"),
   )
 libraryDependencies ++= Seq(
   "org.scalactic" %% "scalactic" % "3.2.19",

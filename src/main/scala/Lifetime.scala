@@ -1,4 +1,4 @@
-package org.yadis
+package io.gitlab.freeeezee.yadis
 
 /**
  * Component instantiation policy. <br><br>
