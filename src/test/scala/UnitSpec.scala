@@ -1,4 +1,4 @@
-package org.yadis
+package io.gitlab.freeeezee.yadis
 
 import org.scalatest.matchers.should.Matchers
 import org.scalatest.wordspec.AnyWordSpec
