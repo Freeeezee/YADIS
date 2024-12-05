@@ -1,6 +1,6 @@
 import xerial.sbt.Sonatype.sonatypeCentralHost
 
-ThisBuild / version := sys.env.getOrElse("BUILD_VERSION", "SNAPSHOT")
+ThisBuild / version := sys.env.getOrElse("VERSION", "")
 
 ThisBuild / scalaVersion := "3.5.0"
 
@@ -19,7 +19,8 @@ lazy val root = (project in file("."))
     licenses := Seq("Apache 2.0" -> url("https://gitlab.com/Freeeezee/yadis/-/blob/main/LICENSE")),
     sonatypeCredentialHost := sonatypeCentralHost,
     publishTo := sonatypePublishToBundle.value,
-    publishMavenStyle := true
+    publishMavenStyle := true,
+    versionScheme := Some("semver-spec")
   )
 
 credentials += Credentials(
