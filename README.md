@@ -1,6 +1,6 @@
 # YADIS - Yet Another Dependency Injection Framework for Scala
 
-![pipeline](https://gitlab.com/Freeeezee/yadis/badges/main/pipeline.svg) ![coverage](https://gitlab.com/Freeeezee/yadis/badges/main/coverage.svg) [![GitLab License](https://img.shields.io/gitlab/license/64783000)](https://gitlab.com/Freeeezee/yadis/-/blob/main/LICENSE) ![Maven Central Version](https://img.shields.io/maven-central/v/io.gitlab.freeeezee/yadis)
+![pipeline](https://gitlab.com/Freeeezee/yadis/badges/main/pipeline.svg) ![coverage](https://gitlab.com/Freeeezee/yadis/badges/main/coverage.svg) [![GitLab License](https://img.shields.io/gitlab/license/64783000)](https://gitlab.com/Freeeezee/yadis/-/blob/main/LICENSE) ![Maven Central Version](https://img.shields.io/maven-central/v/io.gitlab.freeeezee/yadis_3)
 
 YADIS is an automatic, easy to configure dependency injection framework for scala, inspired by .NET's DI framework.
 
