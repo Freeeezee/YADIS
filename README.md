@@ -18,7 +18,7 @@ YADIS is an automatic, easy to configure dependency injection framework for scal
 Add dependency in `build.sbt`:
 
 ```scala
-"org.yadis" %% "yadis" %% "x.x.x"
+"io.gitlab.freeeezee" %% "yadis" %% "x.x.x"
 ```
 
 ## Usage Overview
