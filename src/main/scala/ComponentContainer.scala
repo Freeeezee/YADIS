@@ -91,7 +91,9 @@ class ComponentContainer {
   }
 
   private def ensureAllDependenciesExist(): Unit = {
-    components.foreach(ensureComponentDependenciesExist)
+    components
+      .filter(_.factory.isEmpty)
+      .foreach(ensureComponentDependenciesExist)
   }
 
   private def ensureComponentDependenciesExist(descriptor: ComponentDescriptor): Unit = {

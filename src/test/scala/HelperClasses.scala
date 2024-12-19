@@ -44,3 +44,5 @@ class F extends A, B {
   override def getA: String = s"F.get($num)"
   override def getB: String = s"F.get($num)"
 }
+
+class G(int: Int)
