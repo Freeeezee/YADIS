@@ -70,8 +70,6 @@ class ComponentContainer {
     }
   }
   private def ThrowIfExistsAlready[T, C](using ct: ClassTag[T], cc: ClassTag[C]): Unit = {
-    ThrowIfExistsAlready[C]
-
     if (components.exists(_.traitTag.exists(_.runtimeClass == ct.runtimeClass))) {
       throw new IllegalArgumentException(s"A component of type ${ct.runtimeClass.getName} is already registered")
     }

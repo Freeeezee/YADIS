@@ -37,3 +37,10 @@ class E
 class ChangingClass {
   val value: Int = Random.nextInt()
 }
+
+class F extends A, B {
+  val num: Int = Random.nextInt()
+  
+  override def getA: String = s"F.get($num)"
+  override def getB: String = s"F.get($num)"
+}
