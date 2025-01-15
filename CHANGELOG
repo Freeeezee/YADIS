@@ -1,3 +1,15 @@
 # 1.0.0
 
-Initial Release
+Initial release
+
+# 1.0.1
+
+Fix: An error preventing multiple traits per implementation
+
+# 1.0.2
+
+Fix: An error where components registered with factory methods would incorrectly report missing dependencies if their initializers expected types that were not registered.
+
+# 1.0.3
+
+Fix: The previous fix in 1.0.2 was not fully implemented and tests did not catch the ongoing issue. Should be fixed now.
