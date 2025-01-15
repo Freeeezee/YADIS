@@ -9,6 +9,8 @@ case class ComponentDescriptor(traitTag: Option[ClassTag[?]],
   val directDependencies: List[ClassTag[?]] = initializeDirectDependencies
 
   private def initializeDirectDependencies: List[ClassTag[?]] = {
+    if factory.isDefined then return List.empty
+    
     val constructors = implTag.runtimeClass.getDeclaredConstructors
     
     if (constructors.isEmpty) {

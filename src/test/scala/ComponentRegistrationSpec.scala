@@ -42,7 +42,7 @@ class ComponentRegistrationSpec extends UnitSpec {
       container.register[E](() => new E, Singleton)
       container.register[G](() => new G(5), Singleton)
 
-      ensureProviderWorks(container)
+      ensureProviderWorks(container, includeG = true)
     }
   }
 }
